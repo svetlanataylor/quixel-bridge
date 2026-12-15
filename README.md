@@ -75,3 +75,4 @@ Yes. Add assets to the export queue from the context menu, pick a target engine 
 Quixel, Megascans and Bridge are trademarks of Epic Games, Inc. Blender is a trademark of the Blender Foundation. Unreal Engine is a trademark of Epic Games. This page describes the Windows release of Quixel Bridge; asset licensing and account terms are set by Epic Games.
 
 <!-- m:58bacb09f4 -->
+
